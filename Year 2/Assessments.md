@@ -8,7 +8,7 @@
 	- [x] Lab 4 
 - [ ] Section 3 & 4 : (47%) : 11th Dec
 	- **Days left:** `= (date("2026-12-11") - date(today)).days`
-	- [ ] Lab 6 (*soft deadline:* `= (date("2026-11-22") - date(today)).days`)
+	- [ ] Lab 6 
 	- [ ] Lab 7
 	- [ ] Lab 8
 	- [ ] Lab 9 
@@ -17,6 +17,7 @@
 	- **Days left:** `= (date("2026-12-14") - date(today)).days`
 
 # EMS516U
+
 - [x] In-class test : (50%) : W8
 - [ ] Video lab report, competition, viva (40%) : W12
 - [ ] Skill Portfolio : (10%) : W12 
