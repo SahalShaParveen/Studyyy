@@ -4,11 +4,26 @@
     "type": "split",
     "children": [
       {
-        "id": "34eb2e36b718eb36",
+        "id": "fcbfde55fc17cff6",
         "type": "tabs",
+        "dimension": 89.82706002034588,
         "children": [
           {
-            "id": "22b761b87df30889",
+            "id": "f6d4d315bf3555f3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Year 2/ClankerPuke/512 -1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "512 -1"
+            }
+          },
+          {
+            "id": "536d5632ece269a9",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -20,21 +35,41 @@
               "icon": "lucide-file",
               "title": "Assessments"
             }
-          }
-        ]
-      },
-      {
-        "id": "00b3c4ba748aa1f4",
-        "type": "tabs",
-        "children": [
+          },
           {
-            "id": "a0fef35732d8b387",
+            "id": "2884c1ab07b310bf",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/user/Downloads/unthrottled.doki-theme-88.1.15/extension/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "593422d3a9a05d02",
+        "type": "tabs",
+        "dimension": 10.172939979654121,
+        "children": [
+          {
+            "id": "13b9d9b153edf2a1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Year 2/ClankerPuke/512 -2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "512 -2"
             }
           }
         ]
@@ -99,7 +134,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 410.30078125
   },
   "right": {
     "id": "54d6326eb44e23ee",
@@ -115,6 +150,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Year 2/EMS512U/Sources of Irksome Perplexment.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,6 +169,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Year 2/Assessments.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -175,6 +212,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Year 2/Assessments.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -201,12 +239,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "a0fef35732d8b387",
+  "active": "2884c1ab07b310bf",
   "lastOpenFiles": [
     "Year 2/Assessments.md",
+    "Year 2/EMS516U/Robot-Bug-Follower/simulator.py",
+    "Year 2/EMS516U/Robot-Bug-Follower/src/inc/WallFollower.h",
+    "Year 2/EMS516U/Robot-Bug-Follower/src/inc/Ultrasonic.h",
+    "Year 2/EMS516U/Robot-Bug-Follower/src/inc/Orchestrator.h",
+    "Year 2/EMS516U/Robot-Bug-Follower/src/inc/MyServo.h",
+    "Year 2/EMS516U/Robot-Bug-Follower/src/inc/LineFollower.h",
+    "Year 2/EMS516U/Robot-Bug-Follower/src/inc/Gpios.h",
+    "Year 2/EMS516U/Robot-Bug-Follower/src/inc/DriveController.h",
+    "Year 2/EMS516U/Robot-Bug-Follower/src/inc",
+    "Year 2/EMS516U/Robot-Bug-Follower/src/WallFollower.cpp",
+    "Year 2/EMS516U/Robot-Bug-Follower/Simulator/README.md",
+    "Year 2/ClankerPuke/512 -2.md",
+    "Year 2/ClankerPuke/512 -1.md",
+    "Year 2/EMS512U/Eniola_GroupLabNotes.png",
+    "Year 2/EMS512U/555 Timer.md",
+    "Year 2/EMS512U/TinkerCAD circuit.md",
+    "Year 2/EMS512U/Sources of Irksome Perplexment.md",
+    "Year 2/EMS512U/Pulse Width Modulator.md",
+    "Year 2/EMS512U/Oscillator.md",
+    "Year 2/Ketchup.md",
+    "Year 2/EMS512U/Eniola_Lab2Notes.jpg",
+    "Year 2/EMS512U/Screenshot From 2026-11-18 21-19-15.png",
+    "Year 2/Assets/tinkerCAD Circuit.png",
+    "README.md",
+    "Year 2/Assets/555Pinout.png",
     "Year 2/Untitled 1.md",
-    "Welcome.md",
-    "Untitled",
-    "Year 2"
+    "Welcome.md"
   ]
 }
